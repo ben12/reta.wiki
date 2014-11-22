@@ -16,7 +16,7 @@ So, if your requirements are formatted like this in your document :
 
 Where "NNNN" is the requirement number, "v" the version, "label" the summary description and "content" the detailed description.
 
-Then, regular expression to match requirement start may be : ```^[ \t]*REQ_(RETA_SRS_\d+)_(\w+)[\s-]+(.*)$```
+Then, regular expression to match requirement start may be : ```^[ \t]*REQ_(RETA_SRS_\d+)_(\w+)[\s-]+(.*)$```  
 And regular expression to match requirement end may be : ```^[ \t]*REQ_END[ \t]*$```
 
 Bracket will capture part of text which will be used, for example, for identify the requirement reference using "Id" attribute (<https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html#cg>).  
